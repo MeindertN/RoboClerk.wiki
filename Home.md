@@ -81,7 +81,7 @@ RoboClerk is intended to be part of the build process. In addition to the overal
 
 #### Markdown based templates
 
-For each project, RoboClerk assumes there is a set of templates for each of the documents that RoboClerk is supposed to produce. The templates are configured in the project configuration file. RoboClerk will load the templates, extract any RoboClerk tags, retrieve any information associated with the tags and then replaces the tags with that information in the output files. For specific details on how to use the RoboClerk tags, see the ["Getting Started"](GettingStarted.md#getting-started) document. 
+For each project, RoboClerk assumes there is a set of templates for each of the documents that RoboClerk is supposed to produce. The templates are configured in the project configuration file. RoboClerk will load the templates, extract any RoboClerk tags, retrieve any information associated with the tags and then replaces the tags with that information in the output files. For specific details on how to use the RoboClerk tags, see the ["Getting Started"](GettingStarted) document. 
 
 ##### RoboClerk Tags
 
