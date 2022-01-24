@@ -1,6 +1,6 @@
 # RoboClerk Docs
 
-For the folks that are impatient and want to jump straight into configuring the software for use, please jump to the ["Getting Started"](Getting Started) document. For those of you that enjoy reading lengthy prose on medical device software documentation and the philosophy behind RoboClerk, keep reading! :smiley:
+For the folks that are impatient and want to jump straight into configuring the software for use, please jump to the ["Getting Started"](GettingStarted) document. For those of you that enjoy reading lengthy prose on medical device software documentation and the philosophy behind RoboClerk, keep reading! :smiley:
 
 ## Introduction
 
