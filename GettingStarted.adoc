@@ -11,7 +11,7 @@ To use RoboClerk the following steps should be taken:
 
 ## Installing RoboClerk
 
-RoboClerk is written in .NET 6 and is fully cross platform. When building it from source, there is a build configuration ReleasePublish that will create a `publish` directory just below the project directory into which the RoboClerk application and plugins will be published. In order to run the application the .NET runtime needs to be installed. See [here](https://dotnet.microsoft.com/en-us/download) for instructions. The application can call post processing tools. Some examples of python scripts that I use for post-processing are provided in the source repository.     
+RoboClerk is written in .NET 6 and is fully cross platform. When building it from source, there is a build configuration ReleasePublish that will create a `publish` directory just below the project directory into which the RoboClerk application and plugins will be published. In order to run the application the .NET runtime needs to be installed. See https://dotnet.microsoft.com/en-us/download[here] for instructions. The application can call post processing tools. Some examples of python scripts that I use for post-processing are provided in the source repository.     
 
 ## Configuring RoboClerk
 
@@ -29,7 +29,7 @@ The plugin mechanism is how RoboClerk retrieves the information that it includes
 ## Edit The Templates
 
 The templates form the basis on which RoboClerk builds the medical device documentation. If some documents are re-used across projects with only minor changes, you should consider making a set of master templates that can be shared among projects. This is pretty common with larger documents that describe the SDLC, configuration management and risk management approach followed in the project. 
-Once you have your set of master templates, create a copy of the templates for your specific project and check them in to source control, ideally with the source code of the project. The templates are where you will create those parts of your documents that contain content that will not be automatically generated. Since the generated content for the documentation is in markdown format, it makes sense to use markdown to create the rest of your document as well. The markdown produced by RoboClerk can be processed in any way you want to achieve the desired output format. A great option to consider would be using [Pandoc](http://www.pandoc.org), in that case you can use all the markdown extensions that Pandoc supports.
+Once you have your set of master templates, create a copy of the templates for your specific project and check them in to source control, ideally with the source code of the project. The templates are where you will create those parts of your documents that contain content that will not be automatically generated. Since the generated content for the documentation is in markdown format, it makes sense to use markdown to create the rest of your document as well. The markdown produced by RoboClerk can be processed in any way you want to achieve the desired output format. A great option to consider would be using http://www.pandoc.org[Pandoc], in that case you can use all the markdown extensions that Pandoc supports.
 
 ### Working With RoboClerk Tags
 
@@ -53,11 +53,11 @@ This next tag RoboClerk will be replaced by the name of the software.
 This one by the version: 0.1  
 To trace a system requirement to the text, use a trace tag:
 ```
-An inline tag consists of a number of elements `@@<SOURCE>:<ENTITY ID>(<PARAMETER>)@@`.
+An inline tag consists of a number of elements `@@<SOURCE>:<ENTITY ID>(<PARAMETERS>)@@`.
 
 * `<SOURCE>` indicates to RoboClerk where the data for this tag should be retrieved. 
 * `<ENTITY ID>` is the identifier that RoboClerk uses to determine what data should replace the tag in the output document.
-* `<PARAMETER>` is a comma separated list of parameters
+* `<PARAMETER>` is a comma separated list of parameters which can be empty. An example is @@SLMS:SoftwareRequirement(ItemId=1234)@@. This will match the software requirement with identifier 1234.
 
 
 #### Block Tags
@@ -97,7 +97,7 @@ The block tag has the same elements as the inline tag:
 @@@
 ```
 
-#### Supported Sources
+==== Supported Sources
 
 The following sources are currently supported by RoboClerk. Note that for some sources, using an inline tag can produce strange results because the contents of the tag are incorporated in the output text in-line. Inserting, for example, a complex table like a requirement using an inline tag will probably not result in valid markdown if there is test around the tag. 
 

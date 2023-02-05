@@ -1,8 +1,8 @@
-# RoboClerk Docs
+= RoboClerk Docs
 
 For the folks that are impatient and want to jump straight into configuring the software for use, please jump to the ["Getting Started"](GettingStarted) document. For those of you that enjoy reading lengthy prose on medical device software documentation and the philosophy behind RoboClerk, keep reading! :smiley:
 
-## Introduction
+== Introduction
 
 RoboClerk is a software tool that enables users to collect information from a variety of sources and integrate that information into text based documentation based on markdown. It also features a traceability function that can be used to analyse references between documents and determine the completeness of these trace links. It is highly configurable, fast and supports a plugin interface to allow interoperability with many software lifecycle management systems (SLMS) like Azure Devops and Redmine with other systems like Jira planned for future releases.
 
@@ -14,17 +14,17 @@ If you have a small team working on medical device software, it means the team i
 * Using a text based format for the raw documentation allows the use of standard version control (e.g. GIT) to control documentation. This has the advantage that all the standard tools developers are already familiar using for managing text files can be used on the docs. It also means documentation can be stored and versioned with the code.
 * Using the SLMS/source code as the source of truth. These are tools that developers use every day and they tend to be well integrated into their workflow already.
 
-I hear you asking, "But what about the non-developer stakeholders that only can work with word?". Using the [pandoc](https://pandoc.org/) tool allow seamless conversion of markdown based text documents to the word format and back to markdown. Changes in the document outside of the areas pulled from the source of truth can then be merged back into the documentation using version control software that can merge text documents. Additionally, RoboClerk supports linking all elements taken from an SLMS back to the SLMS so finding the information in the SLMS during a document review is simple.  
+I hear you asking, "But what about the non-developer stakeholders that only can work with word?". Using the https://pandoc.org/[pandoc] tool allows seamless conversion of markdown based text documents to the word format and back to markdown. Changes in the document outside of the areas pulled from the source of truth can then be merged back into the documentation using version control software that can merge text documents. Additionally, RoboClerk supports linking all elements taken from an SLMS back to the SLMS so finding the information in the SLMS during a document review is simple.  
 
 The RoboClerk software is written in .NET Core and should be completely cross platform (even though it has not been tested on anything other than windows). This documentation is focussed on creating a mental model of the software first while keeping the technical details for later sections. If you are interested in jumping straight in, try the "Getting Started" section. 
 
-## The High Level Architecture
+== The High Level Architecture
 
-### Documentation Data Architecture
+=== Documentation Data Architecture
 
 The ISO 62304 standard is not prescriptive in how it expects best development practices to be documented. However, it does presume a certain high level structure with two levels of requirements and a number of other entities that can be related to each other and should, in that case, be traceable through the documentation.  
 
-![High level entities](images/TraceEntities.drawio.png)
+image::images/TraceEntities.drawio.png[High level entities]
 
 This image shows the basic traceable entities (aka truth entities), the system and software requirements. Documentation traceability can generally be implemented by defining these two types of requirements and then referring to them in a document to establish trace. For example, to establish trace from a software requirement to its design, one can simply refer to the software requirement at the location in the design specification where the design for that requirement is outlined. RoboClerk supports a particular kind of tag, a trace tag, for this exact purpose. The Risk Control Measure entity is shown in the image as that is an outcome of the risk management process and each risk control measure is either a system or a software level requirement. System and software level requirements that are not risk control measures are generally created by first determining the system level requirement (which can come from a wide variety of sources, e.g. product management, regulatory affairs, etc.) and then breaking the system level requirement down into more specific software requirements. Software Requirements trace directly to Software System Tests that test the software requirements. 
 
@@ -52,31 +52,31 @@ This image shows the basic traceable entities (aka truth entities), the system a
 Note that not all organizations will have these documents with these titles and that some documents only apply to certain ISO 62304 safety classifications (A, B or C). The standard contains more details about what artifacts are required for each of the three different safety classifications. 
 The set of documents that RoboClerk can support is limitless as any documents can be added to the project configuration file. Even documents that are not managed or generated by RoboClerk can be added to facilitate referencing those documents. 
 
-### Data Flow
+=== Data Flow
 
 The following diagram show how data enters and leaves the RoboClerk system:
 
-![Data flow diagram](images/architecture.drawio.png)
+image::images/architecture.drawio.png[Data flow diagram]
 
-RoboClerk takes in information from various datasources like Software Lifecycle Managment Systems (SLMS), the source code, and Binary Artifact Management Systems. Examples are [Microsoft Azure Devops](https://azure.microsoft.com/en-us/services/devops/) for an SLMS, pre-specified test documentation in the source code for unit tests and [JFrog Artifactory](https://jfrog.com/artifactory/) for a Binary Artifact Management System. Note that light gray functionality is not currently implemented but is planned for a future release. Below we will discuss each of the elements of the diagram to familiarize you with them.
+RoboClerk takes in information from various datasources like Software Lifecycle Managment Systems (SLMS), the source code, and Binary Artifact Management Systems. Examples are https://azure.microsoft.com/en-us/services/devops/[Microsoft Azure Devops] for an SLMS, pre-specified test documentation in the source code for unit tests and https://jfrog.com/artifactory/[JFrog Artifactory] for a Binary Artifact Management System. Note that light gray functionality is not currently implemented but is planned for a future release. Below we will discuss each of the elements of the diagram to familiarize you with them.
 
-#### SLMS
+==== SLMS
 
 The typical information that can be retrieved from an SLMS are requirements, bugs, issues, test cases and their relations. For example, when a software requirement is retrieved the relationship information can be used to determine what its parent requirement is and what test cases test the requirement. Each of these items typically has a unique identifier that can be used to trace a product requirement, through a software requirement all the way through implementation and testing. This information is critical to document to comply with ISO 62304. 
 
-#### RoboClerk DataSource Plugin
+==== RoboClerk DataSource Plugin
 
-Each source of data that is to be used in the RoboClerk system (with the exception of the project configuration file) requires a DataSource Plugin. This plugin contains the logic needed to extract the information from the data source in a format that is usable for RoboClerk. In this way RoboClerk can extract information from a variety of systems and sources. It also makes customization for RoboClerk straightforward. All information from all datasources is combined and made available to the RoboClerk Core.  
+Each source of data that is to be used in the RoboClerk system (with the exception of the project configuration file) requires a DataSource Plugin. This plugin contains the logic needed to extract the information from the data source in a format that is usable for RoboClerk. In this way RoboClerk can xtract information from a variety of systems and sources. It also makes customization for RoboClerk straightforward. All information from all datasources is combined and made available to the RoboClerk Core.  
 
-#### RoboClerk Configuration File
+==== RoboClerk Configuration File
 
-RoboClerk has a configuration file to configure various pieces of the system. All configuration files use the [TOML](https://toml.io/en/) format to make editing and interpretation by humans easier. The configuration file contains comments that explain the different options. At a high level the following software features can be configured there:
+RoboClerk has a configuration file to configure various pieces of the system. All configuration files use the https://toml.io/en/[TOML] format to make editing and interpretation by humans easier. The configuration file contains comments that explain the different options. At a high level the following software features can be configured there:
 * The list of data source plugins to load and use
 * The list of filesystem locations where to search for plugins
 * The output directory where the final, generated documents should be placed
 * The logging level (log file is placed in output directory)
 
-#### Project Configuration File
+==== Project Configuration File
 
 RoboClerk is intended to be part of the build process. In addition to the overall configuration file, each set of documents for a particular software project has its own project configuration file. This TOML file contains settings that are specific to this particular project such as:
 * All the locations of the document templates for this project. RoboClerk has a standard set of documents that it supports. If no information is provided, RoboClerk assumes that that document is not relevant and will ignore it.
@@ -84,15 +84,15 @@ RoboClerk is intended to be part of the build process. In addition to the overal
 * Configured traceability allows you to specify what items should trace to and from what documents. This allows you to customize the traceability analysis to match the standard operating procedure in your organization.
 * Custom project based values. RoboClerk supports inline tags in the document templates that are replaced with the values from this file in the final documentation. One application is to customize boilerplate document content for a particular project. For example, the name and version of the software in the templates should be a tag in this file so that templates can be easily reused between projects. 
 
-#### Markdown based templates
+==== Markdown based templates
 
 For each project, RoboClerk assumes there is a set of templates for each of the documents that RoboClerk is supposed to produce. The templates are configured in the project configuration file. RoboClerk will load the templates, extract any RoboClerk tags, retrieve any information associated with the tags and then replaces the tags with that information in the output files. For specific details on how to use the RoboClerk tags, see the ["Getting Started"](GettingStarted) document. 
 
-##### RoboClerk Tags
+===== RoboClerk Tags
 
 At a high level there are two types of tags that are supported, container tags and inline tags. The delimiter for container tags is `@@@` while inline tags are `@@`. Container tags start on a line and end on a different line while inline tags have to be on a single line (no line breaks in the tag definition). The tags take parameters that configure what and how output is generated in the output documents.
 
-#### Output Markdown Documents
+==== Output Markdown Documents
 
 The output documents are exactly like the templates but every RoboClerk tag has been replaced with information gathered from the data sources. This also means you cannot use these documents as input templates.
 
