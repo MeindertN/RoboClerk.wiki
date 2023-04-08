@@ -52,17 +52,17 @@ docker load -i redmine-demo.tar.gz
 ```
 After this completes successfully, you can start the container as follows:
 ```
-docker run -p 3000:3000 redmine-demo
+docker run -p 3001:3000 redmine-demo
 ```
 After this command the Redmine system will be available at:
 ```
-http://localhost:3000/
+http://localhost:3001/
 ```
 To log into the system use the account `admin` and password `password123`. There is a single test project with example issues that can be imported by RoboClerk. Use the following values in the Redmine plugin configuration file:
 ```
 # This is the RoboClerk Redmine plugin configuration
 
-RedmineAPIEndpoint = "http://localhost:3000/"
+RedmineAPIEndpoint = "http://localhost:3001/"
 RedmineAPIKey = "014a75c443c18891c3baf8f7f2d2ce37aa27b94c"
 
 # The name of the project that we will be pulling from Redmine
@@ -91,6 +91,6 @@ Ignore = [ "Rejected" ]
 # If you do not wish the software to include hyperlinks, just set this
 # variable to an empty string "".
 
-RedmineBaseURL = "http://localhost:3000/issues/"
+RedmineBaseURL = "http://localhost:3001/issues/"
 ``` 
 You will notice that only the SoftwareSystemTest, Bug, Risk and SOUP trackers have custom fields. The other trackers are standard Redmine issues. When configuring your own version of Redmine, adding additional fields to issues is not a problem, removing fields that RoboClerk expects will be problematic.

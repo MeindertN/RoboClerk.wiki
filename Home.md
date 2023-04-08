@@ -1,6 +1,6 @@
 # RoboClerk Docs
 
-For the folks that are impatient and want to jump straight into configuring the software for use, please jump to the ["Getting Started"](GettingStarted) document. For those of you that enjoy reading lengthy prose on medical device software documentation and the philosophy behind RoboClerk, keep reading! :smiley:
+For the folks that are impatient and want to jump straight into configuring the software for use, please jump to the ["Additional Details"](AdditionalDetails) document. For those of you that enjoy reading lengthy prose on medical device software documentation and the philosophy behind RoboClerk, keep reading! :smiley:
 
 ## Introduction
 
@@ -116,7 +116,7 @@ RoboClerk is intended to be part of the build process. In addition to the overal
 
 #### Asciidoc based templates
 
-For each project, RoboClerk assumes there is a set of templates for each of the documents that RoboClerk is supposed to produce. The templates are configured in the project configuration file. RoboClerk will load the templates, extract any RoboClerk tags, retrieve any information associated with the tags and then replaces the tags with that information in the output files. For specific details on how to use the RoboClerk tags, see the ["Getting Started"](GettingStarted) document. 
+For each project, RoboClerk assumes there is a set of templates for each of the documents that RoboClerk is supposed to produce. The templates are configured in the project configuration file. RoboClerk will load the templates, extract any RoboClerk tags, retrieve any information associated with the tags and then replaces the tags with that information in the output files. For specific details on how to use the RoboClerk tags, see the ["Additional Details"](AdditionalDetails) document. 
 
 ##### RoboClerk Tags
 
