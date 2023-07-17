@@ -106,5 +106,8 @@ Unfortunately, Azure Devops only allows processes (i.e. the set of workitem type
     * Fieldname: License
         * Type: Picklist (string)
             * A list of different licenses that a SOUP may have. Recording the license is not important for ISO62304 compliance but it is a good idea for a variety of reasons.
+    * Fieldname: Manufacturer
+        * Type: Text (single line)
+            * The manufacturer of this SOUP.
 
 Once both Azure Devops and the RoboClerk plugin are configured correctly, you can attempt to run RoboClerk. Good luck!
