@@ -1,1 +1,118 @@
-<mxfile host="app.diagrams.net" modified="2023-02-12T23:17:57.305Z" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36 Edg/110.0.1587.41" etag="HSsXjk_mucKwam4s7PcK" version="16.6.1" type="device"><diagram id="A9TLXH9mF__Vp7Axk_Au" name="Page-1">5Vrbcts2EP0aPSbDqy6PiZxeJsnUE6dt/JSBSJhEAwIMCFpSv74LkuANlKPUskjZMxoNsVwC4DlnFwtIM3ed7H4VKI0/8hDTmWOFu5l7NXMc23OcmfpY4b60LFZeaYgECSunxnBD/sWV0aqsOQlx1nGUnFNJ0q4x4IzhQHZsSAi+7brdcdodNUURNgw3AaKm9W8Syri0Ln2rsf+GSRTrkW2rupMg7VwZshiFfNsyue9m7lpwLsurZLfGVIGncSmf++XA3XpiAjN5zAP3Hzd/5f6tH33488My+ITff58nr6pe7hHNqxf+xDd8TbH49pWwNJfV3OVeAyJ4zkKs+rRm7tttTCS+SVGg7m5BAmCLZUKhZcNl1TsWEu8OTtuuwQAVYZ5gKfbgUj3gVvBV+rE1nNuGjdoWt5jQNlQJIKp7bjCCiwqmn4DMeQAynssJYubbY2PmGZj9LnHyGScpRRLCe2zAHKuLmOP6JmLeORHzDcQSHBI0PaSWA9o6K1JzA6lrmkeErTm7I9HkAHPdsQFbHE5gU8VsdJGtDMyueLC7FjzAWUZYdBMIksrpJTJ7NTZyeu3pQpcn6oUc65glwB4FOe/YOJ0/GXKuiRwRUOTyYt5Q8UpEGIhP1cQNjpaMkYI2xBKLhDCs5guFJ9wQObyJYwEiRJLCF+CBb8AoxALAhhmxogdlDWuaetQAyLKLfyYF/4bXnHIBFsZhUPftHaG0Z0KURAyaFN+pHhRhBGrtN5U5IWGoBhmkuxtKJ2C8zir1om8y7iwGGHefjHGzTvojlYQzVGyqDpGf6eQD2xuhIOCZfJXWuakmFGUBIcCqciR0IOaeKbH20qzm6g3meYg1y7l2KG9jXMQhSdRutGYHdrrwtSnusIDm4aEIRUojShWI6QcgGwTK/WUw7CwGGD5v6Jpl6OFkXZAXFLVWLjR5mvQyhkuftKhkX0ygus7oNJrF8aNorCtrNVkWNsQK/o86rnopxI4fn0uD2M9xO9cCI2FepExrs+8xtyXFAJ3EapU5+3nyZ/f4860B/lZn5c/cgem9w4HcqRfHpsylPAB3zd3rmTNHiYKPbbK0xu35kdkPRs8bOxgdc09ogA9bkjfq/L4BtcVDFyPAQey/qMZrXzdvK8+icbVre17tO9ji0PgFoIcsKAqJCMuH5DnMQAthfwBgbRMYdEzuu9MYQr0a4ZqTYvesFTHvVUNWj7iM5yLA1VNO6yeCXkee30vb/b1tiYPRERCF9i23VDlkhye8Gp5vI6myw0ZgNaSP0Jz5U8djNHesdqaiCa9P5bGa+KG4DmjiZLyZpyCPyhU7Ir+0rm+btAGtJlGoxs/niRLUB95mNaYmvP4Rl32pmjDPSU6zfrRXj9Zi8vTrhzelXOHoAuFc68fJdGEes1y4LvxJ6WJ15rriZLowD2cuXBfzKenC9S5VF+Zpz4XrYjEpXVxsvjAPiy5cF7Y1JWH8783I0wkDms1f8Ur35g+N7rv/AA==</diagram></mxfile>
+<mxfile host="app.diagrams.net" modified="2023-10-29T19:35:42.691Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36 Edg/118.0.2088.46" etag="_scDxxecS9bPF0wks1BU" version="21.6.1" type="device">
+  <diagram id="A9TLXH9mF__Vp7Axk_Au" name="Page-1">
+    <mxGraphModel dx="1426" dy="793" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-1" value="RoboClerk_input" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="30" y="120" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-2" value="RoboClerk_output" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="30" y="536" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-4" value="ItemTemplates" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="200" y="235" width="140" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-5" value="media" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="200" y="280" width="140" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-6" value="PluginConfig" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="200" y="330" width="140" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-7" value="RoboClerkConfig" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="200" y="380" width="140" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-9" value="DocxProcessingScripts" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="200" y="190" width="140" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-10" value="Document Templates" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="199" y="460" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-13" value="Directory containing templates that determine how truth entities are rendered in the document" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="380" y="230" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-14" value="Optional directory containing scripts for post-processing the asciidoc files" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="380" y="185" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-15" value="Directory where image files to be included in the documentation can be placed" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="380" y="275" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-16" value="Directory containing the configuration files for the plugins" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="380" y="325" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-17" value="Directory containing the configuration files for RoboClerk and the project" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="380" y="375" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-18" value="The files produced by RoboClerk will be placed here" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="180" y="531" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-19" value="Template files for the documents are located here.&amp;nbsp;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="379" y="475" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-20" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" target="vMbVu5Y5gLUL8cReKq6m-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="200" as="sourcePoint" />
+            <mxPoint x="450" y="360" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="90" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-21" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="490" as="sourcePoint" />
+            <mxPoint x="160" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-23" value="" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="vMbVu5Y5gLUL8cReKq6m-9" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="410" as="sourcePoint" />
+            <mxPoint x="160" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-24" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="vMbVu5Y5gLUL8cReKq6m-4" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="245" as="sourcePoint" />
+            <mxPoint x="450" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-25" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="vMbVu5Y5gLUL8cReKq6m-5" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="290" as="sourcePoint" />
+            <mxPoint x="450" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-26" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="vMbVu5Y5gLUL8cReKq6m-6" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="340" as="sourcePoint" />
+            <mxPoint x="450" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-27" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="vMbVu5Y5gLUL8cReKq6m-7" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="390" as="sourcePoint" />
+            <mxPoint x="450" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMbVu5Y5gLUL8cReKq6m-28" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="vMbVu5Y5gLUL8cReKq6m-10" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="159" y="490" as="sourcePoint" />
+            <mxPoint x="449" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="W4un_QlOn-Kmv64Qzjc6-1" value="AIPromptTemplates" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="420" width="140" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="W4un_QlOn-Kmv64Qzjc6-2" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="W4un_QlOn-Kmv64Qzjc6-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="W4un_QlOn-Kmv64Qzjc6-3" value="Directory containing the prompt template files for the AI system" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="379" y="415" width="270" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

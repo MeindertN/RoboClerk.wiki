@@ -9,7 +9,8 @@ To use RoboClerk the following steps should be taken:
 6. Edit the document templates
 7. Run RoboClerk (could be set up to run automatically with certain builds)
 8. Perform post-processing on the asciidoc files. Tip: development platforms like GitHub and GitLab can render asciidoc natively.
-9. Perform document reviews
+9. Obtain AI Document Feedback
+10. Perform document reviews
 
 ## Pull or Create RoboClerk Docker container
 
@@ -190,6 +191,115 @@ One important thing to understand about the example above is that this assumes y
 		workingDirectory = ""
 		ignoreErrors = "False"
 ```
+
+## Obtain AI Document Feedback
+
+At the moment RoboClerk supports interfacing with OpenAI or the Azure Open AI APIs. It is possible to obtain feedback on the quality of your requirements. In this setup, RoboClerk will send your requirements to the configured Open AI API with context. You can control the context that is submitted via the prompt template. Currently the only feedback that can be retrieved is regarding your requirements. All different requirement types are supported. For each requirement type a separate prompt can be created and these are stored in the `AIPromptTemplates` directory in the `RoboClerk_input` directory. 
+
+The prompt files themselves are in toml format and contain model parameters as well as conversational context. Within the conversational context there are several roles available, similar to the OpenAI playground. The roles are `system`, `user` and `assistant`. The system role is used to set the starting condition. The user role speaks for itself and the assistant is the LLM. What these roles allow you to do is to provide context for your query. You can provide examples to the LLM of the type of response you are looking for. I've included an example prompt for receiving feedback on the quality of requirements. 
+```
+model = "gpt-3.5-turbo"
+temperature = 0.2
+max_tokens = 256
+top_p = 1
+frequency_penalty = 0
+presence_penalty = 0
+
+  [[messages]]
+  role = "system"
+  content = """You are a very helpful, expert business analyst in a medical device software company reviewing a requirements document. You always aim to answer questions precisely and in a professional manner. Your audience is the project manager and developers of a medical device software product."""
+
+  [[messages]]
+  role = "user"
+  content = """You will be analyzing and reviewing documentation requirements for the following product, please indicate that you are ready to analyze requirements: "@@Config:ProductDescription()@@" """
+
+  [[messages]]
+  role = "assistant"
+  content = """I am ready to analyze requirements."""
+
+  [[messages]]
+  role = "user"
+  content = """Imagine that the quality of requirements are measured along two axes, these are ambiguity and clarity. Your task is to assign a clarity and an ambiguity label to requirements. The clarity label of a requirement can either be "very clear", "somewhat clear","somewhat unclear" or "unclear". The ambiguity label of a requirement can either be "unambiguous", "somewhat unambiguous", "somewhat ambiguous", "ambiguous".  Provide an explanation for each of the assigned labels and an improved requirement text (when possible) that is both clear and unambiguous. Provide your answer in JSON format. The requirement to analyze is: "Users should be able to view past result data when they need to.""""
+
+  [[messages]]
+  role = "assistant"
+  content = """{
+  "clarity":{
+  "label":"Clear",
+  "explanation":"The intent to provide historical data is clear."
+  },
+  "ambiguity":{
+  "label":"Somewhat ambiguous",
+  "explanation":"\"When they need to\" is ambiguous as it doesn't specify any conditions or triggers."
+  },
+  "better_requirement":"The user interface shall provide a dedicated section for viewing historical result data, allowing users to select and view data from specific dates and times."
+  }"""
+
+  [[messages]]
+  role = "user"
+  content = """The requirement to analyze is: "Patient data backups should be done at appropriate intervals." """
+  
+  [[messages]]
+  role = "assistant"
+  content = """{
+  "clarity":{
+  "label":"Somewhat clear",
+  "explanation":"The intent to backup data is clear."
+  },
+  "ambiguity":{
+  "label":"Ambiguous",
+  "explanation":"\"Appropriate intervals\" is ambiguous as it doesn't specify the frequency."
+  },
+  "better_requirement":"The software shall automatically backup patient data to the cloud server every 24 hours."
+  }"""
+
+ [[messages]]
+ role = "user"
+ content = """The requirement to analyze is: "%{RequirementDescription}%" """
+
+```
+As you can see in this example, the system role is used to set the system up as a business analyst. Since these prompt templates are processed similarly to the asciidoc templates you can use RoboClerk tags in this toml file and RoboClerk will insert information in exactly the same way. Use this to pull context information into the prompt. This is shown in the first "user" role message in the example where context information about the product is pulled into the prompt through `@@Config:ProductDescription()@@`. The way RoboClerk now uses these prompts requires inserting information extracted from a truth item, in this case the truth item is a requirement. You can directly refer to the properties of the RequirementItem object and pull them into the prompt. This is done using the `%{}%` tags. 
+
+This is shown in the last line of the prompt example where the description field of the RequirementItem is pulled into the prompt. As you can see, the prompt conversation primes the LLM to produce output in JSON. The prompt is run for each requirement and the result is written into a JSON file. At the same time RoboClerk inserts a tag into the document so that it is clear what text the comment applies to. The python post processing scripts included with RoboClerk insert the comments into the word documents that the standard RoboClerk pipeline produces. 
+
+Note that these comments are only produced if you enable the AI plugin in the RoboClerk configuration file:
+```
+# Indicate what AI system plugin you'd like to use (if any). Provide "" for no AI plugin.
+# If you have an OpenAI key, you can use "OpenAIPlugin"
+AISystemPlugin = "OpenAIPlugin"
+```
+Next you should configure the OpenAIPlugin configuration file:
+```
+# This is the RoboClerk OpenAI plugin configuration
+# This plugin allows RoboClerk to provide intelligent
+# feedback to the documentation elements it is using
+# to build the documentation.
+
+# Set to true to use the Azure version of the openAI API
+# If set to false, the regular openAI API is used
+
+UseAzureOpenAI = "false"
+
+# If you are using the regular openAI API, the following
+# API key must be set
+
+OpenAIKey = "SUPERSECRETKEYDONOTSHARE"
+
+# If you are using the Azure version of the openAI API the
+# Azure openAI resource URI and the Azure openAI resource
+# API key must be provided
+
+AzureOpenAIUri = ""
+
+AzureOpenAIResourceKey = ""
+
+# Here you can define what prompt template files to use for
+# the various truth items.
+SystemRequirement = "/AIPromptTemplates/OpenAI/SystemRequirement.toml"
+SoftwareRequirement = "/AIPromptTemplates/OpenAI/SoftwareRequirement.toml"
+DocumentationRequirement = "/AIPromptTemplates/OpenAI/DocumentationRequirement.toml"
+```
+With both of these items configured you are ready to proceed and the AI comments JSON file will be written in the RoboClerk_output directory the next time you run RoboClerk.
 
 ## Perform Document Review
 

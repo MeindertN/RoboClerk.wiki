@@ -1,1 +1,178 @@
-<mxfile host="app.diagrams.net" modified="2023-02-12T21:56:45.787Z" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36 Edg/110.0.1587.41" etag="ZxqEhGRiUMT2bUGVIKtj" version="16.6.1" type="device"><diagram id="5sHfEm1eRBb87D2dIJsl" name="Page-1">7Vxfc6o4HP00Pm4HEhF9vNX2bmfa2e51d277tBMhArdInBir7qffRBL+hSraIjCr0wf4JQRyzknyyxHbg+PF9jtFS/+JuDjsAcPd9uCkB4DZB6An/gx3F0fsUT8OeDRwZaU0MA3+xTJoyOg6cPEqV5ERErJgmQ86JIqww3IxRCnZ5KvNSZi/6xJ5WAtMHRTq0Z+By/w4OrSMNP47Djxf3dk0ZMkCqcoysPKRSzaZELzrwTElhMVHi+0YhwI8hUt83f0HpcmDURyxKhf85VmW/eeLbQzsH2DzNHr5+/Gf32Qr7yhcyw5PH5+m8oHZTqHAn30pDp1dGEQuprAHbzd+wPB0iRxRsOHs85jPFiE/M/nhjKx5TfdxlgSQ8+ZREf1jzXgzWMZXMeemJY7fMHN8WTAPwnAqn2FFQtGPW73TqgeYMrzNhCQI3zFZYEZ3vIos7VvxFVKQ5lDys0npHcmQn2VWEYukoryk5RR0fiBxP4EDoHNA1pTDCowxH08aGbxJrn58nAINzTEJCeXnLp6jdchEFUbJG1bxHoDG/iNKlFyNpCVFBifR8+sjCBo5gqBhaQSZoIShYV0EQY2gCV5iru7IEY/9hCI+C1CNJxqPAIn/uVxxTu73n4NsXYaKPtTHSikVg7qo6GtU/CAzMg4xfePhCWIoGTvP4doLogOsGCey8gV4mkM7BygwmgbUahDQ1si8SAs0K045tdEyuNKi09L89GNrtOirc+R+E3mnyJZCtFoFTh7qPC94G7AXWSKOX0X8xpJnk22m2mSXOXnGNOBdwlTFIt69l+xJpiVxmja1P1NtVZvgVrHWjqaRDFEPs+PTN3ZzSbcugAzBVgm/KkZxiFjwnk/Vy0iXd3gmAe9ZmgkaheUNFHQT91telU2tiw1ZhZTFLjQUA6M1tNdg0u3zZTlshSy/QoKFuQfvPwfnnvNFCyqK1rqKtg7Rjq6iPUO0sKJoB1fR1iFaUCUD4JirbIhQ5hOPRCi8S6MF3aZ1HglZSk39woztpB2G1ozkhZ/KNlXqa7as5uXerqhCMKoow0/qyyp6BkProrIwdVlk8/UxieaBt6a8i4Rn6sZ9EOq2TqMb0/4Q5Ado46m2qSc1z5T8Eh5vFwCF/bwiR03jqW52aOYS9uzyfDASFx7NVIvGQZAsY5RXXQlI/RKQQG1erKkb4rXq6jBVx9V2zLS2agMKdAsoVZoflaYuuAvDqHvLXYAR5GEEjcOo+8JdgFH7pqNpGHU3uAswFpbaklXkwjDq7u236fjhYUIcHp2hFYcPGC5x1gu8z2IZXix5/otX+6fmDy1CW1GCIlE1m0sy5K26QEpho2Y1TQrQV/YxWcyCaE9GzlF/iOaELmRu2aqkclCcd3VUh2X50qg2VCukAR1xcT7k5+h2WC4+x3fDssGWmjKal3K2KVN0d+o2ZSokUR0R4SWtROsq22ZlWyFpvcr2I2f7KtumZFvh20b1vuA8xFup39sTpXymLM8ZAl+UBiTvp36ZK96QMoseZGVljgoN9S/rwitcP3ThactM4qLr3vx7R8qCaJNLPLBhDiVg67ueC9vEsA02ccJVi21iWGF/2CagWmoTwzbYxKfD2DabGLbBJj4dxrbZxLANNvHpMLbNJoYHbWJlD+89YR+L1KXEBzZ89C5KZhhH+0xwGXKQ3V7iIwdZL9OYU7LoZd3OBqzk04lrm5UML7wDurFzL/mkm57PuJpd26VYdj5XTsbvZ/fP2u+Gat6lwAovPv4/98+jisqELXd2YEeVqUbU1xuSqYJeM9o6Zkje1DDtHX+3cVh1fryqsB4VVthbn72SgpMkVTYZHhbvxUXYrkW6AyLkp+lv7uPq6X8ugHf/AQ==</diagram></mxfile>
+<mxfile host="app.diagrams.net" modified="2023-10-29T19:29:55.593Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36 Edg/118.0.2088.46" etag="AvLJbviFu9gyLgQUaZjc" version="21.6.1" type="device">
+  <diagram id="5sHfEm1eRBb87D2dIJsl" name="Page-1">
+    <mxGraphModel dx="1426" dy="793" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Tg557QX7067R2wM9XUL_-1" value="SLMS" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;sketch=1;fillStyle=solid;" parent="1" vertex="1">
+          <mxGeometry x="45" y="180" width="90" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-2" value="Source Code" style="ellipse;whiteSpace=wrap;html=1;sketch=1;fillColor=default;strokeColor=#000000;shadow=0;sketchStyle=rough;fillStyle=solid;" parent="1" vertex="1">
+          <mxGeometry x="30" y="305" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-3" value="Dependency Manager" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;fillColor=#FFFFFF;strokeColor=#000000;fillStyle=solid;" parent="1" vertex="1">
+          <mxGeometry x="30" y="430" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-4" value="RoboClerk DataSource Plugin" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="1" vertex="1">
+          <mxGeometry x="187" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-5" value="RoboClerk DataSource Plugin" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;fillColor=#FFFFFF;strokeColor=#000000;fillStyle=solid;" parent="1" vertex="1">
+          <mxGeometry x="187" y="315" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-6" value="RoboClerk DataSource Plugin" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;fillColor=#FFFFFF;strokeColor=#000000;fillStyle=solid;" parent="1" vertex="1">
+          <mxGeometry x="187" y="430" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-7" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;sketch=1;" parent="1" source="Tg557QX7067R2wM9XUL_-1" target="Tg557QX7067R2wM9XUL_-4" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="420" as="sourcePoint" />
+            <mxPoint x="450" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-8" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;sketch=1;fillColor=#eeeeee;strokeColor=#000000;" parent="1" source="Tg557QX7067R2wM9XUL_-2" target="Tg557QX7067R2wM9XUL_-5" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="420" as="sourcePoint" />
+            <mxPoint x="450" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-9" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;sketch=1;fillColor=#eeeeee;strokeColor=#000000;" parent="1" source="Tg557QX7067R2wM9XUL_-3" target="Tg557QX7067R2wM9XUL_-6" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="420" as="sourcePoint" />
+            <mxPoint x="450" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-17" value="RoboClerk Configuration File" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="1" vertex="1">
+          <mxGeometry x="482" y="430" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-18" value="Project Configuration File" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="90" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-20" value="" style="group;sketch=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="509" y="40" width="140" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-11" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="Tg557QX7067R2wM9XUL_-20" vertex="1">
+          <mxGeometry width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-12" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="Tg557QX7067R2wM9XUL_-20" vertex="1">
+          <mxGeometry x="10" y="10" width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-13" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="Tg557QX7067R2wM9XUL_-20" vertex="1">
+          <mxGeometry x="20" y="20" width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-14" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="Tg557QX7067R2wM9XUL_-20" vertex="1">
+          <mxGeometry x="30" y="30" width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-15" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="Tg557QX7067R2wM9XUL_-20" vertex="1">
+          <mxGeometry x="40" y="40" width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-16" value="ASCIIDoc based document templates with text and RoboClerk tags" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="Tg557QX7067R2wM9XUL_-20" vertex="1">
+          <mxGeometry x="50" y="50" width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-21" value="Combined DataSource Information" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="1" vertex="1">
+          <mxGeometry x="360" y="200" width="80" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-22" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;sketch=1;" parent="1" source="Tg557QX7067R2wM9XUL_-4" target="Tg557QX7067R2wM9XUL_-21" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="370" as="sourcePoint" />
+            <mxPoint x="450" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-23" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;sketch=1;fillColor=#eeeeee;strokeColor=#000000;" parent="1" source="Tg557QX7067R2wM9XUL_-5" target="Tg557QX7067R2wM9XUL_-21" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="370" as="sourcePoint" />
+            <mxPoint x="450" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-24" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;sketch=1;fillColor=#eeeeee;strokeColor=#000000;" parent="1" source="Tg557QX7067R2wM9XUL_-6" target="Tg557QX7067R2wM9XUL_-21" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="370" as="sourcePoint" />
+            <mxPoint x="450" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-28" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;sketch=1;" parent="1" source="Tg557QX7067R2wM9XUL_-21" target="Tg557QX7067R2wM9XUL_-29" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="360" as="sourcePoint" />
+            <mxPoint x="490" y="345" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-29" value="RoboClerk Core" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="1" vertex="1">
+          <mxGeometry x="482" y="315" width="228" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-30" value="" style="group;sketch=1;" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="770" y="310" width="140" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-31" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="Tg557QX7067R2wM9XUL_-30" vertex="1">
+          <mxGeometry width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-32" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="Tg557QX7067R2wM9XUL_-30" vertex="1">
+          <mxGeometry x="10" y="10" width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-33" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="Tg557QX7067R2wM9XUL_-30" vertex="1">
+          <mxGeometry x="20" y="20" width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-34" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="Tg557QX7067R2wM9XUL_-30" vertex="1">
+          <mxGeometry x="30" y="30" width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-35" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="Tg557QX7067R2wM9XUL_-30" vertex="1">
+          <mxGeometry x="40" y="40" width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-36" value="ASCIIDoc documents where RoboClerk tags have been replaced with information from DataSources" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" parent="Tg557QX7067R2wM9XUL_-30" vertex="1">
+          <mxGeometry x="50" y="50" width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-38" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0.39;entryY=0.033;entryDx=0;entryDy=0;sketch=1;entryPerimeter=0;" parent="1" target="Tg557QX7067R2wM9XUL_-29" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="572" y="240" as="sourcePoint" />
+            <mxPoint x="450" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-39" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.333;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;sketch=1;entryPerimeter=0;" parent="1" source="Tg557QX7067R2wM9XUL_-29" target="Tg557QX7067R2wM9XUL_-31" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="330" as="sourcePoint" />
+            <mxPoint x="450" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-40" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;sketch=1;" parent="1" source="Tg557QX7067R2wM9XUL_-18" target="Tg557QX7067R2wM9XUL_-21" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="330" as="sourcePoint" />
+            <mxPoint x="450" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Tg557QX7067R2wM9XUL_-41" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=1;exitDx=0;exitDy=0;sketch=1;" parent="1" source="Tg557QX7067R2wM9XUL_-18" target="Tg557QX7067R2wM9XUL_-29" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="330" as="sourcePoint" />
+            <mxPoint x="450" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zqPhEs9rd_9vmhMO1t_u-1" value="" style="endArrow=classic;html=1;rounded=0;exitX=1.125;exitY=0.821;exitDx=0;exitDy=0;exitPerimeter=0;sketch=1;curveFitting=1;jiggle=2;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="541.5" y="433.0899999999999" as="sourcePoint" />
+            <mxPoint x="541.5" y="375" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zqPhEs9rd_9vmhMO1t_u-2" value="RoboClerk &lt;br&gt;AI Plugin" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="430" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zqPhEs9rd_9vmhMO1t_u-3" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.868;entryY=1.033;entryDx=0;entryDy=0;entryPerimeter=0;sketch=1;curveFitting=1;jiggle=2;" edge="1" parent="1" source="zqPhEs9rd_9vmhMO1t_u-2" target="Tg557QX7067R2wM9XUL_-29">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="660" y="420" as="sourcePoint" />
+            <mxPoint x="660" y="375" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zqPhEs9rd_9vmhMO1t_u-4" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" vertex="1" parent="1">
+          <mxGeometry x="770" y="130" width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="zqPhEs9rd_9vmhMO1t_u-5" value="" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="140" width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="zqPhEs9rd_9vmhMO1t_u-6" value="JSON documents with AI System Comments" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;" vertex="1" parent="1">
+          <mxGeometry x="790" y="150" width="90" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="zqPhEs9rd_9vmhMO1t_u-7" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=-0.022;entryY=0.807;entryDx=0;entryDy=0;entryPerimeter=0;sketch=1;curveFitting=1;jiggle=2;" edge="1" parent="1" target="zqPhEs9rd_9vmhMO1t_u-4">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="710" y="315" as="sourcePoint" />
+            <mxPoint x="760" y="265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
